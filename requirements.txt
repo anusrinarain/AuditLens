@@ -1,0 +1,39 @@
+# AuditLens dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core framework ─────────────────────────────────────────────────────────────
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-huggingface>=0.1.0
+sentence-transformers>=2.7.0
+langchain-core>=0.3.0
+
+# ── PDF parsing ────────────────────────────────────────────────────────────────
+unstructured[pdf]>=0.15.0
+PyMuPDF>=1.24.0
+pdfplumber>=0.11.0    # layout-aware table extraction — see ingestion/parser.py:parse_tables_with_pdfplumber
+
+# ── Embeddings + reranking ─────────────────────────────────────────────────────
+torch>=2.0.0
+transformers>=4.40.0
+
+# ── Vector database ────────────────────────────────────────────────────────────
+qdrant-client>=1.9.0          # local file-based mode included — no server needed
+langchain-qdrant>=0.1.3       # QdrantVectorStore (replaces langchain_community.Qdrant)
+
+# ── BM25 ──────────────────────────────────────────────────────────────────────
+rank-bm25>=0.2.2
+
+# ── LLM inference ─────────────────────────────────────────────────────────────
+requests>=2.31.0
+
+# ── UI ─────────────────────────────────────────────────────────────────────────
+gradio>=4.40.0
+
+# ── Reporting ──────────────────────────────────────────────────────────────────
+openpyxl>=3.1.0
+python-docx>=1.1.0
+
+# ── Utilities ──────────────────────────────────────────────────────────────────
+numpy>=1.26.0
+langchain-text-splitters>=0.3.0
